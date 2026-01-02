@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Financial Services | Bank & Financial Services</title>
+
+<style>
+.header-content {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    max-width:1200px;
+    margin:auto;
+}
+
+.logo {
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo img {
+    width:55px;   /* logo size */
+    height:auto;
+}
+
+.logo span {
+    color:#ffffff;
+    font-size:24px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+/* ===== RESET ===== */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+    font-family:"Segoe UI", Arial, sans-serif;
+    background:#f4f7fb;
+    color:#222;
+    line-height:1.6;
+}
+
+/* ===== HEADER ===== */
+header{
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    padding:25px 10px;
+    text-align:center;
+}
+header h1{
+    color:#fff;
+    font-size:32px;
+    margin-bottom:12px;
+    letter-spacing:1px;
+}
+
+/* ===== NAV ===== */
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:600;
+    position:relative;
+}
+nav a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0%;
+    height:2px;
+    background:#ffd369;
+    transition:0.3s;
+}
+nav a:hover{color:#ffd369;}
+nav a:hover::after{width:100%;}
+
+/* ===== HERO ===== */
+.hero{
+    padding:70px 8%;
+    text-align:center;
+    background:linear-gradient(135deg,#89f7fe,#66a6ff);
+    border-radius:16px;
+    margin:20px auto;
+}
+.hero h2{
+    font-size:38px;
+    margin-bottom:15px;
+    color:#1f2a44;
+}
+.hero p{
+    font-size:18px;
+    color:#333;
+}
+
+/* ===== SERVICES CARDS ===== */
+.services{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    width:90%;
+    margin:40px auto;
+}
+.service-card{
+    background:#ffffff;
+    width:280px;
+    padding:30px 20px;
+    text-align:center;
+    border-radius:16px;
+    box-shadow:0 12px 25px rgba(0,0,0,0.12);
+    transition:transform 0.3s, box-shadow 0.3s;
+}
+.service-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 18px 35px rgba(0,0,0,0.2);
+}
+.service-card img{
+    width:70px;
+    margin-bottom:15px;
+}
+.service-card h3{
+    font-size:22px;
+    margin-bottom:10px;
+    color:#203a43;
+}
+.service-card p{
+    font-size:15px;
+    color:#555;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#0f2027;
+    color:#ffffff;
+    text-align:center;
+    padding:18px;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <div class="header-content">
+        <div class="logo">
+            <img src="logo.png" alt="Bank Logo">
+            <span>Bank & Financial Services</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Banking</a>
+            <a href="financial services.html">Financial Services</a>
+            <a href="technology.html">Banking Technology</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <h2>Our Financial Services</h2>
+    <p>
+        We provide a wide range of financial services designed to meet the needs
+        of individuals and businesses in the modern digital world.
+    </p>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="services">
+
+    <div class="service-card">
+        <img src="savings.png" alt="Savings Account">
+        <h3>Savings Account</h3>
+        <p>Secure savings accounts with attractive interest rates and easy access.</p>
+    </div>
+
+    <div class="service-card">
+        <img src="loan.png" alt="Loans">
+        <h3>Loans</h3>
+        <p>Personal, home, and business loans with flexible repayment options.</p>
+    </div>
+
+    <div class="service-card">
+        <img src="cards.png" alt="Cards">
+        <h3>Debit & Credit Cards</h3>
+        <p>Safe and convenient cards for cashless and digital transactions.</p>
+    </div>
+
+    <div class="service-card">
+        <img src="investment.png" alt="Investments">
+        <h3>Investments</h3>
+        <p>Smart investment plans to help grow your money securely.</p>
+    </div>
+
+    <div class="service-card">
+        <img src="insurance.png" alt="Insurance">
+        <h3>Insurance</h3>
+        <p>Life and general insurance services for financial protection.</p>
+    </div>
+
+    <div class="service-card">
+        <img src="digital.png" alt="Digital Banking">
+        <h3>Digital Banking</h3>
+        <p>Online and mobile banking services available anytime, anywhere.</p>
+    </div>
+
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>© 2025 | Designed & Developed by Aniket Maurya</p>
+</footer>
+
+</body>
+</html>

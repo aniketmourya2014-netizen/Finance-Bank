@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About Banking | Bank & Financial Services</title>
+
+<style>
+.header-content {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    max-width:1200px;
+    margin:auto;
+}
+
+.logo {
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo img {
+    width:55px;   /* logo size */
+    height:auto;
+}
+
+.logo span {
+    color:#ffffff;
+    font-size:24px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+/* ===== RESET ===== */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:"Segoe UI", Arial, sans-serif;background:#f4f7fb;color:#222;line-height:1.6;}
+
+/* ===== HEADER ===== */
+header{
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    padding:25px 10px;
+    text-align:center;
+}
+header h1{color:#fff;font-size:32px;margin-bottom:12px;letter-spacing:1px;}
+nav a{color:#fff;text-decoration:none;margin:0 15px;font-weight:600;position:relative;}
+nav a::after{content:"";position:absolute;left:0;bottom:-5px;width:0%;height:2px;background:#ffd369;transition:0.3s;}
+nav a:hover{color:#ffd369;}
+nav a:hover::after{width:100%;}
+
+/* ===== HERO ===== */
+.hero{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-between;
+    padding:60px 8%;
+    background:linear-gradient(135deg,#84fab0,#8fd3f4);
+    border-radius:16px;
+    margin:20px auto;
+}
+.hero-text{width:48%;}
+.hero-text h2{font-size:38px;margin-bottom:15px;color:#1f2a44;}
+.hero-text p{font-size:18px;color:#333;}
+.hero-img{width:48%;}
+.hero-img img{width:100%;border-radius:16px;box-shadow:0 15px 35px rgba(0,0,0,0.25);}
+
+/* ===== INFO CARDS ===== */
+.info-cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-around;
+    width:90%;
+    margin:40px auto;
+    gap:20px;
+}
+.card{
+    background:#fff;
+    flex:1 1 250px;
+    padding:25px;
+    border-radius:16px;
+    box-shadow:0 12px 25px rgba(0,0,0,0.1);
+    text-align:center;
+    transition:transform 0.3s;
+}
+.card:hover{transform:translateY(-10px);}
+.card img{width:60px;margin-bottom:15px;}
+.card h3{font-size:22px;margin-bottom:10px;color:#203a43;}
+.card p{font-size:15px;color:#555;line-height:1.5;}
+
+/* ===== VIDEO SECTION ===== */
+.video-section{
+    width:90%;
+    margin:40px auto;
+    text-align:center;
+}
+.video-section iframe{
+    width:100%;
+    max-width:800px;
+    height:450px;
+    border-radius:16px;
+    box-shadow:0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* ===== FOOTER ===== */
+footer{background:#0f2027;color:#fff;text-align:center;padding:18px;font-size:14px;}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <div class="header-content">
+        <div class="logo">
+            <img src="logo.png" alt="Bank Logo">
+            <span>Bank & Financial Services</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Banking</a>
+            <a href="financial services.html">Financial Services</a>
+            <a href="technology.html">Banking Technology</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <div class="hero-text">
+        <h2>About Banking</h2>
+        <p>Banking is the backbone of economy, providing secure, reliable, and efficient financial services. Modern banks offer digital solutions, investments, and loans for individuals and businesses worldwide.</p>
+    </div>
+    <div class="hero-img">
+        <img src="bank-about.jpg" alt="About Banking">
+    </div>
+</section>
+
+<!-- ===== INFO CARDS ===== -->
+<section class="info-cards">
+    <div class="card">
+        <img src="history.png" alt="History Icon">
+        <h3>History of Banking</h3>
+        <p>Banking started centuries ago to help people save and lend money safely. Today, it has evolved with technology to provide seamless services.</p>
+    </div>
+    <div class="card">
+        <img src="j.png" alt="Importance Icon">
+        <h3>Importance</h3>
+        <p>Banks provide financial security, loans for businesses and personal needs, digital payments, and support for economic growth globally.</p>
+    </div>
+    <div class="card">
+        <img src="features.png" alt="Features Icon">
+        <h3>Modern Features</h3>
+        <p>Online banking, mobile apps, credit cards, digital wallets, and AI-powered services make banking fast, convenient, and accessible.</p>
+    </div>
+</section>
+
+<!-- ===== VIDEO SECTION ===== -->
+<section class="video-section">
+    <h3>Learn More About Banking</h3>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/fTTGALaRZoc?si=UiS04RHfQDNU62P_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>© 2025 | Designed & Developed by Aniket Maurya</p>
+</footer>
+
+</body>
+</html>
